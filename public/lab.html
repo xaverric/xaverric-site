@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lab - Daniel Jílek</title>
+  <meta name="description" content="Two experiments built from code: a split-flap logo sting played by your scroll and a desk lamp written as one Blender script.">
+  <link rel="canonical" href="https://xaverric.cz/lab">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#000000">
+  <meta name="author" content="Daniel Jílek">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="xaverric.cz">
+  <meta property="og:url" content="https://xaverric.cz/lab">
+  <meta property="og:title" content="Lab - Daniel Jílek">
+  <meta property="og:description" content="A split-flap logo sting played by your scroll and a desk lamp written as one Blender script.">
+  <meta property="og:image" content="https://xaverric.cz/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Daniel Jílek">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lab - Daniel Jílek">
+  <meta name="twitter:image" content="https://xaverric.cz/og.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/lab/lab.css">
+  <script src="/lab/boot.js"></script>
+  <script src="/lab/vendor/scroll-video.js" defer></script>
+  <script src="/lab/flap.js" defer></script>
+  <script src="/lab/lamp.js" type="module"></script>
+</head>
+<body>
+  <a class="skip" href="#lamp">Skip to the desk lamp</a>
+  <header class="top">
+    <a class="lockup" href="/">Daniel Jílek</a>
+  </header>
+  <main>
+    <section class="flap" aria-labelledby="lab-title">
+      <div class="flap__stage">
+        <picture>
+          <source media="(max-width: 760px)" srcset="/lab/flap/still-1080.webp">
+          <img class="flap__still" src="/lab/flap/still-1920.webp" width="1920" height="1080" alt="A split-flap board reading Daniel Jílek, with xaverric.cz on a smaller row underneath.">
+        </picture>
+        <video class="flap__video" muted playsinline preload="none" poster="/lab/flap/still-1920.webp" aria-hidden="true" tabindex="-1"></video>
+        <div class="flap__text">
+          <h1 class="title" id="lab-title">Lab</h1>
+          <p class="lede">Two experiments built from code: a split-flap sting your scroll plays, and a desk lamp written as one Blender script.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sting" aria-labelledby="sting-title">
+      <h2 class="piece__title" id="sting-title">Split-flap sting</h2>
+      <div class="sting__text">
+        <p class="piece__body">My name on a flip board, written as an HTML page animated with GSAP and rendered to video. Every one of its 71 frames is a keyframe, so the browser can jump to any of them and your scroll picks which.</p>
+        <p class="note">2.4 seconds, 618 KB on a desktop, 279 KB on a phone.</p>
+      </div>
+    </section>
+
+    <section class="lamp" id="lamp" aria-labelledby="lamp-title" tabindex="-1">
+      <figure class="lamp__stage">
+        <img class="lamp__poster" src="/lab/lamp/poster-lit.webp" width="1000" height="1100" loading="lazy" decoding="async" alt="A green balanced-arm desk lamp with brass joints, its arm reaching out and the lit shade pointing down.">
+        <canvas class="lamp__canvas" aria-hidden="true"></canvas>
+      </figure>
+      <div class="lamp__text">
+        <h2 class="piece__title" id="lamp-title">Desk lamp</h2>
+        <p class="piece__body">A balanced-arm lamp written as one Python script for Blender: 27 parts and four joints, each joint a number from 0 to 1 baked into its own animation. three.js poses it here.</p>
+        <div class="poses" role="group" aria-label="Pose">
+          <button class="pose" type="button" data-pose="parked" data-label="Parked" aria-pressed="false">Parked</button>
+          <button class="pose" type="button" data-pose="swivelled" data-label="Swivelled" aria-pressed="false">Swivelled</button>
+          <button class="pose" type="button" data-pose="raised" data-label="Raised" aria-pressed="false">Raised</button>
+          <button class="pose" type="button" data-pose="reading" data-label="Reading" aria-pressed="true">Reading</button>
+        </div>
+        <p class="note note--js" data-note>The first pose loads the 287 KB model and three.js.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <a class="lockup lockup--ink" href="/"><span class="mark" aria-hidden="true"><span class="mark__bar"></span></span>Daniel Jílek</a>
+    <a class="link" href="https://github.com/xaverric" rel="me noopener">GitHub</a>
+  </footer>
+</body>
+</html>

@@ -1,39 +1,65 @@
 [
-  {
-    "date": "2026-09-24",
-    "macrostructure": "Typographic Card",
-    "theme": "custom",
-    "theme_axes": "light / grotesk-sans / neutral",
-    "vibe": "name and two links, nothing else",
-    "genre": "modern-minimal",
-    "nav": "none",
-    "footer": "none",
-    "enrichment": "none",
-    "brief": "xaverric.cz minimal redesign: name, GitHub, LinkedIn"
+ {
+  "date": "2026-12-01",
+  "shape": "Pinned scroll story",
+  "theme": "custom",
+  "axes": "board dark + paper / grotesk-sans / neutral",
+  "hero": "full-bleed split-flap board scrubbed by scroll",
+  "nav": "home link top-left",
+  "footer": "lockup and GitHub",
+  "imagery": "own video render and own Blender render",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "lab-board-lamp",
+  "sections": [
+   "board hero",
+   "sting caption",
+   "desk lamp",
+   "footer"
+  ],
+  "signature": "the flip board writes the name under the reader scroll",
+  "waived": [
+   "7b",
+   "77"
+  ],
+  "prompt": "xaverric.cz/lab: two experiments, split-flap sting and Blender desk lamp",
+  "mode": "build"
+ },
+ {
+  "date": "2026-09-24",
+  "macrostructure": "Typographic Card",
+  "theme": "custom",
+  "theme_axes": "light / grotesk-sans / neutral",
+  "vibe": "name and two links, nothing else",
+  "genre": "modern-minimal",
+  "nav": "none",
+  "footer": "none",
+  "enrichment": "none",
+  "brief": "xaverric.cz minimal redesign: name, GitHub, LinkedIn"
+ },
+ {
+  "date": "2026-09-24",
+  "macrostructure": "Marquee Hero",
+  "theme": "custom",
+  "theme_axes": "light / roman-serif / warm",
+  "vibe": "warm paper, hand-set type, one vermilion signal",
+  "genre": "editorial",
+  "nav": "N9 Edge-aligned minimal",
+  "footer": "Ft4 Dense colophon",
+  "enrichment": "none",
+  "palette": {
+   "paper": "oklch(95.2% 0.014 78)",
+   "ink": "oklch(21% 0.016 55)",
+   "accent": "oklch(58% 0.205 34)",
+   "paperDark": "oklch(17.5% 0.012 55)",
+   "inkDark": "oklch(93% 0.014 80)",
+   "accentDark": "oklch(68% 0.18 36)"
   },
-  {
-    "date": "2026-09-24",
-    "macrostructure": "Marquee Hero",
-    "theme": "custom",
-    "theme_axes": "light / roman-serif / warm",
-    "vibe": "warm paper, hand-set type, one vermilion signal",
-    "genre": "editorial",
-    "nav": "N9 Edge-aligned minimal",
-    "footer": "Ft4 Dense colophon",
-    "enrichment": "none",
-    "palette": {
-      "paper": "oklch(95.2% 0.014 78)",
-      "ink": "oklch(21% 0.016 55)",
-      "accent": "oklch(58% 0.205 34)",
-      "paperDark": "oklch(17.5% 0.012 55)",
-      "inkDark": "oklch(93% 0.014 80)",
-      "accentDark": "oklch(68% 0.18 36)"
-    },
-    "fonts": {
-      "display": "Fraunces 290 (SOFT 100)",
-      "body": "Fraunces 380 (text optical size)",
-      "mono": "JetBrains Mono"
-    },
-    "brief": "xaverric.cz - personal site of Daniel Jílek with the leaderborder showcase, live GitHub and leaderborder numbers, connect band"
-  }
+  "fonts": {
+   "display": "Fraunces 290 (SOFT 100)",
+   "body": "Fraunces 380 (text optical size)",
+   "mono": "JetBrains Mono"
+  },
+  "brief": "xaverric.cz - personal site of Daniel Jílek with the leaderborder showcase, live GitHub and leaderborder numbers, connect band"
+ }
 ]

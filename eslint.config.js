@@ -3,7 +3,7 @@ import security from "eslint-plugin-security";
 import globals from "globals";
 
 export default [
-  { ignores: ["**/node_modules/**", "**/.wrangler/**"] },
+  { ignores: ["**/node_modules/**", "**/.wrangler/**", "public/lab/vendor/**"] },
   js.configs.recommended,
   security.configs.recommended,
   {
